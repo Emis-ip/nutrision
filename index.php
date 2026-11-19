@@ -1,8 +1,3 @@
-$penus = curl()
-
-
-
-
 
 
 <!DOCTYPE html>
@@ -16,7 +11,10 @@ $penus = curl()
 <body>
     <div class="main1">
         <div class="container1">
-            
+            <div class="prof">
+
+            </div>
+            <div class="bf"></div>
         </div>
     </div>
   
