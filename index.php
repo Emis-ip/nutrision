@@ -11,10 +11,24 @@
 <body>
     <div class="main1">
         <div class="container1">
+            <div class="time">
+                
+            </div>
             <div class="prof">
 
             </div>
-            <div class="bf"></div>
+            <div class="bf">
+
+            </div>
+            <div class="rec">
+
+            </div>
+            <div class="prog">
+
+            </div>
+        </div>
+        <div class="container2">
+            
         </div>
     </div>
   

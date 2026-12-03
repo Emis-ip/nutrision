@@ -14,20 +14,60 @@ height:100vh;
 
 .container1{
 height:100%;
-width: 50%;
+width: 30%;
 background-color:rgb(41, 200, 184);
 }
 
+.time{
+    height: 15%;
+width: 100%;
+background-color: rgb(36, 156, 82);     
+margin:0px auto;
+
+display: flex;
+flex-direction: row;
+}
 
 .prof{
-height: 2%;
-width: 5%;
+height: 12%;
+width: 85%;
 background-color: beige;
+border-radius: 10px;
+margin:0px auto;
+margin-top: 30px;
+display: flex;
+flex-direction: row;
 }
 
 .bf{
-height: 60px;
-width: 50px;
+height: 12%;
+width: 85%;
 background-color: rgb(191, 191, 223);
+border-radius: 10px;
+margin:0px auto;
+margin-top: 30px;
+display: flex;
+flex-direction: row;
+}
 
+.rec{
+height: 12%;
+width: 85%;
+background-color: rgb(145, 54, 122);
+border-radius: 10px;
+margin:0px auto;
+margin-top: 30px;
+display: flex;
+flex-direction: row;
+}
+
+.prog{
+height: 12%;
+width: 85%;
+background-color: rgb(4, 4, 128);
+border-radius: 10px;
+margin:0px auto;
+margin-top: 30px;
+display: flex;
+flex-direction: row;
 }
