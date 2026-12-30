@@ -1,12 +1,9 @@
-var span = document.getElementById('span');
-
-function time() {
-  var d = new Date();
-  var s = d.getSeconds();
-  var m = d.getMinutes();
-  var h = d.getHours();
-  span.textContent = 
-    ("0" + h).substr(-2) + ":" + ("0" + m).substr(-2) + ":" + ("0" + s).substr(-2);
+// Live clock shown in <span id="span">
+const clock = document.getElementById("span");
+ 
+function updateClock() {
+    clock.textContent = new Date().toLocaleTimeString("en-GB"); // 24-hour HH:MM:SS
 }
-
-setInterval(time, 1000);
+ 
+updateClock();                  // show the time straight away
+setInterval(updateClock, 1000); // then update every second
